@@ -1,0 +1,15 @@
+# Node
+node_modules/
+.env
+
+# Flutter
+.dart_tool/
+build/
+ios/Pods/
+android/.gradle/
+
+# VS Code
+.vscode/
+
+# System
+.DS_Store
